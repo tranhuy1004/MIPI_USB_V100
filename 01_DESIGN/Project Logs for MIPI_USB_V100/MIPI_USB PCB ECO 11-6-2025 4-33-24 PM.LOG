@@ -1,0 +1,39 @@
+Added Component: Designator=Y1(OSC_ECS-2520S25-250-FN-TR)
+Added Component: Designator=Y2(OSC_ECS-327ATQMV-AS-TR)
+Add Pin To Net: Unknown Pin: Pin J6-1
+Add Pin To Net: Unknown Pin: Pin J6-2
+Add Pin To Net: Unknown Pin: Pin J6-3
+Add Pin To Net: Unknown Pin: Pin J6-4
+Add Pin To Net: Unknown Pin: Pin J6-5
+Add Pin To Net: Unknown Pin: Pin J6-6
+Add Pin To Net: Unknown Pin: Pin J6-7
+Add Pin To Net: Unknown Pin: Pin J6-8
+Add Pin To Net: Unknown Pin: Pin J6-M1
+Add Pin To Net: Unknown Pin: Pin J6-M2
+Add Pin To Net: Unknown Pin: Pin U4-1
+Add Pin To Net: Unknown Pin: Pin U4-2
+Add Pin To Net: Unknown Pin: Pin U4-3
+Add Pin To Net: Unknown Pin: Pin U4-4
+Add Pin To Net: Unknown Pin: Pin U4-5
+Add Pin To Net: Unknown Pin: Pin U4-6
+Add Pin To Net: Unknown Pin: Pin U4-8
+Add Pin To Net: Unknown Pin: Pin U5-2
+Add Pin To Net: Unknown Pin: Pin U5-3
+Add Pin To Net: Unknown Pin: Pin U5-7
+Add Pin To Net: Unknown Pin: Pin U5-8
+Add Pin To Net: Unknown Pin: Pin U5-10
+Add Pin To Net: Unknown Pin: Pin U5-15
+Add Pin To Net: Unknown Pin: Pin U5-16
+Added Pin To Net: NetName=NetR16_2 Pin=Y1-1
+Added Pin To Net: NetName=GND Pin=Y1-2
+Added Pin To Net: NetName=CLK_19M2 Pin=Y1-3
+Added Pin To Net: NetName=+3.3V Pin=Y1-4
+Added Pin To Net: NetName=NetR21_2 Pin=Y2-1
+Added Pin To Net: NetName=GND Pin=Y2-2
+Added Pin To Net: NetName=CLK_32768 Pin=Y2-3
+Added Pin To Net: NetName=+3.3V Pin=Y2-4
+Add Class Member: Failed to add class member : Component J6 HEADER 8x1
+Add Class Member: Failed to add class member : Component U4 S25FS128SAGMFI100
+Add Class Member: Failed to add class member : Component U5 MX25L25645GMI-08G
+Added Member To Class: ClassName=MCU Member=Component Y1 ECS-2520MVLC-192-BN-TR
+Added Member To Class: ClassName=MCU Member=Component Y2 ECS-327ATQMV-AS-TR

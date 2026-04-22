@@ -1,0 +1,142 @@
+Removed Pin From Net: NetName=GND Pin=C13-1
+Removed Pin From Net: NetName=+5V_VBUS Pin=C13-2
+Removed Pin From Net: NetName=GND Pin=C14-1
+Removed Pin From Net: NetName=GND Pin=C15-1
+Removed Pin From Net: NetName=GND Pin=D2-2
+Removed Pin From Net: NetName=+5V_VBUS Pin=JP2-1
+Removed Pin From Net: NetName=+5V_VBUS Pin=R8-2
+Removed Pin From Net: NetName=+5V Pin=R12-2
+Removed Pin From Net: NetName=GND Pin=R13-1
+Removed Pin From Net: NetName=GND Pin=R14-2
+Removed Pin From Net: NetName=GND Pin=R15-1
+Removed Pin From Net: NetName=+5V_VBUS Pin=U3-5
+Removed Pin From Net: NetName=GND Pin=U3-8
+Removed Member From Class: ClassName=POWER Member=C11
+Removed Member From Class: ClassName=POWER Member=C12
+Removed Member From Class: ClassName=POWER Member=C13
+Removed Member From Class: ClassName=POWER Member=C14
+Removed Member From Class: ClassName=POWER Member=C15
+Removed Member From Class: ClassName=POWER Member=D2
+Removed Member From Class: ClassName=POWER Member=JP2
+Removed Member From Class: ClassName=POWER Member=R8
+Removed Member From Class: ClassName=POWER Member=R9
+Removed Member From Class: ClassName=POWER Member=R10
+Removed Member From Class: ClassName=POWER Member=R11
+Removed Member From Class: ClassName=POWER Member=R12
+Removed Member From Class: ClassName=POWER Member=R13
+Removed Member From Class: ClassName=POWER Member=R14
+Removed Member From Class: ClassName=POWER Member=R15
+Removed Member From Class: ClassName=POWER Member=U3
+Change Component Footprint: Designator=C11 Old Footprint=CAP_C_3225X80 New Footprint=CAP_C_1608X80
+Change Component Footprint: Designator=C12 Old Footprint=CAP_C_3225X80 New Footprint=CAP_C_1608X80
+Change Component Comment : Designator=R9 Old Comment=47k New Comment=22R
+Change Component Comment : Designator=R10 Old Comment=47k New Comment=22R
+Change Component Comment : Designator=C11 Old Comment=100uF/20V New Comment=0.1uF/10V
+Change Component Comment : Designator=C12 Old Comment=100uF/20V New Comment=0.1uF/10V
+Change Component Comment : Designator=R8 Old Comment=470k New Comment=10k
+Add component: Footprint Not Found MOLEX_532610771
+Added Component: Designator=J5(Header_254P_8x2_Z)
+Added Component: Designator=J6(Header_254P_4x1)
+Add component: Footprint Not Found SC-88
+Add component: Footprint Not Found SC-88
+Add component: Footprint Not Found OSCDFN250X200X89-4N
+Added Pin To Net: NetName=+3.3V Pin=C11-2
+Added Pin To Net: NetName=RAM_nRESET Pin=C12-2
+Added Pin To Net: NetName=+5V Pin=J2-15
+Add Pin To Net: Unknown Pin: Pin J4-1
+Add Pin To Net: Unknown Pin: Pin J4-2
+Add Pin To Net: Unknown Pin: Pin J4-3
+Add Pin To Net: Unknown Pin: Pin J4-4
+Add Pin To Net: Unknown Pin: Pin J4-5
+Add Pin To Net: Unknown Pin: Pin J4-6
+Add Pin To Net: Unknown Pin: Pin J4-7
+Added Pin To Net: NetName=I2C_EN1 Pin=J5-3
+Added Pin To Net: NetName=I2C_EN2 Pin=J5-5
+Added Pin To Net: NetName=RAM_nRESET Pin=J5-7
+Added Pin To Net: NetName=+3.3V Pin=J6-1
+Added Pin To Net: NetName=GND Pin=J6-4
+Added Pin To Net: NetName=RAM_nRESET Pin=R8-1
+Added Pin To Net: NetName=+3.3V Pin=R8-2
+Add Pin To Net: Unknown Pin: Pin U6-1
+Add Pin To Net: Unknown Pin: Pin U6-2
+Add Pin To Net: Unknown Pin: Pin U6-3
+Add Pin To Net: Unknown Pin: Pin U6-4
+Add Pin To Net: Unknown Pin: Pin U6-5
+Add Pin To Net: Unknown Pin: Pin U6-6
+Add Pin To Net: Unknown Pin: Pin U7-1
+Add Pin To Net: Unknown Pin: Pin U7-2
+Add Pin To Net: Unknown Pin: Pin U7-3
+Add Pin To Net: Unknown Pin: Pin U7-4
+Add Pin To Net: Unknown Pin: Pin U7-5
+Add Pin To Net: Unknown Pin: Pin U7-6
+Add Pin To Net: Unknown Pin: Pin U9-2
+Add Pin To Net: Unknown Pin: Pin U9-3
+Add Pin To Net: Unknown Pin: Pin U9-7
+Add Pin To Net: Unknown Pin: Pin U9-8
+Add Pin To Net: Unknown Pin: Pin U9-10
+Add Pin To Net: Unknown Pin: Pin U9-15
+Add Pin To Net: Unknown Pin: Pin U9-16
+Add Pin To Net: Unknown Pin: Pin X1-1
+Add Pin To Net: Unknown Pin: Pin X1-2
+Add Pin To Net: Unknown Pin: Pin X1-3
+Add Pin To Net: Unknown Pin: Pin X1-4
+Added Pin To Net: NetName=GPIO_20 Pin=J5-9
+Added Pin To Net: NetName=GPIO_20 Pin=U4-E6
+Added Net: Name=GPIO_20
+Added Pin To Net: NetName=GPIO_21 Pin=J5-11
+Added Pin To Net: NetName=GPIO_21 Pin=U4-B4
+Added Net: Name=GPIO_21
+Added Pin To Net: NetName=GPIO_22 Pin=J5-13
+Added Pin To Net: NetName=GPIO_22 Pin=U4-C8
+Added Net: Name=GPIO_22
+Added Pin To Net: NetName=GPIO_23 Pin=J5-15
+Added Pin To Net: NetName=GPIO_23 Pin=U4-B3
+Added Net: Name=GPIO_23
+Added Pin To Net: NetName=GPIO_24 Pin=J5-2
+Added Pin To Net: NetName=GPIO_24 Pin=U4-A11
+Added Net: Name=GPIO_24
+Added Pin To Net: NetName=GPIO_25 Pin=J5-4
+Added Pin To Net: NetName=GPIO_25 Pin=U4-G5
+Added Net: Name=GPIO_25
+Added Pin To Net: NetName=GPIO_26 Pin=J5-6
+Added Pin To Net: NetName=GPIO_26 Pin=U4-C4
+Added Net: Name=GPIO_26
+Added Pin To Net: NetName=GPIO_30 Pin=J5-8
+Added Pin To Net: NetName=GPIO_30 Pin=U4-G4
+Added Net: Name=GPIO_30
+Added Pin To Net: NetName=GPIO_31 Pin=J5-10
+Added Pin To Net: NetName=GPIO_31 Pin=U4-H4
+Added Net: Name=GPIO_31
+Added Pin To Net: NetName=GPIO_32 Pin=J5-12
+Added Pin To Net: NetName=GPIO_32 Pin=U4-L4
+Added Net: Name=GPIO_32
+Added Pin To Net: NetName=GPIO_44 Pin=J5-14
+Added Pin To Net: NetName=GPIO_44 Pin=U4-F3
+Added Net: Name=GPIO_44
+Added Pin To Net: NetName=GPIO_45 Pin=J5-16
+Added Pin To Net: NetName=GPIO_45 Pin=U4-C9
+Added Net: Name=GPIO_45
+Added Pin To Net: NetName=NetJ6_2 Pin=J6-2
+Added Pin To Net: NetName=NetJ6_2 Pin=R9-2
+Added Net: Name=NetJ6_2
+Added Pin To Net: NetName=NetJ6_3 Pin=J6-3
+Added Pin To Net: NetName=NetJ6_3 Pin=R10-2
+Added Net: Name=NetJ6_3
+Added Pin To Net: NetName=UART_RX Pin=R10-1
+Added Pin To Net: NetName=UART_RX Pin=U4-E4
+Added Net: Name=UART_RX
+Added Pin To Net: NetName=UART_TX Pin=R9-1
+Added Pin To Net: NetName=UART_TX Pin=U4-E5
+Added Net: Name=UART_TX
+Added Member To Class: ClassName=MCU Member=Component C11 0.1uF/10V
+Added Member To Class: ClassName=MCU Member=Component C12 0.1uF/10V
+Add Class Member: Failed to add class member : Component J4 JST_6
+Added Member To Class: ClassName=MCU Member=Component J5 Header 8x2_Z
+Added Member To Class: ClassName=MCU Member=Component J6 Header 4x1
+Added Member To Class: ClassName=MCU Member=Component R8 10k
+Added Member To Class: ClassName=MCU Member=Component R9 22R
+Added Member To Class: ClassName=MCU Member=Component R10 22R
+Add Class Member: Failed to add class member : Component U6 NL7SZ97DFT2G-Q
+Add Class Member: Failed to add class member : Component U7 NL7SZ97DFT2G-Q
+Add Class Member: Failed to add class member : Component U9 MX25L25645GMI-08G
+Add Class Member: Failed to add class member : Component X1 SG-8101CG 19.4000M-TBGPA0

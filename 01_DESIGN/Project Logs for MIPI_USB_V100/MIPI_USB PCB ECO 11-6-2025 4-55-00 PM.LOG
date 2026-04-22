@@ -1,0 +1,30 @@
+Added Component: Designator=J6(MOLEX_0532610871)
+Added Component: Designator=U4(SOIC127P602X173-8N)
+Added Component: Designator=U5(SOIC127P1030X265-16N)
+Added Pin To Net: NetName=+5V Pin=J6-1
+Added Pin To Net: NetName=USB2.0_D_N Pin=J6-2
+Added Pin To Net: NetName=USB2.0_D_P Pin=J6-3
+Added Pin To Net: NetName=USB3.0_SSTX_N Pin=J6-4
+Added Pin To Net: NetName=USB3.0_SSTX_P Pin=J6-5
+Added Pin To Net: NetName=USB3.0_SSRX_P Pin=J6-6
+Added Pin To Net: NetName=USB3.0_SSRX_N Pin=J6-7
+Added Pin To Net: NetName=GND Pin=J6-8
+Added Pin To Net: NetName=GND Pin=J6-M1
+Added Pin To Net: NetName=GND Pin=J6-M2
+Added Pin To Net: NetName=SPI_nSC Pin=U4-1
+Added Pin To Net: NetName=SPI_MISO Pin=U4-2
+Added Pin To Net: NetName=NetR29_1 Pin=U4-3
+Added Pin To Net: NetName=GND Pin=U4-4
+Added Pin To Net: NetName=SPI_MOSI Pin=U4-5
+Added Pin To Net: NetName=SPI_SCK Pin=U4-6
+Added Pin To Net: NetName=+3.3V Pin=U4-8
+Added Pin To Net: NetName=+3.3V Pin=U5-2
+Added Pin To Net: NetName=RAM_nRESET Pin=U5-3
+Added Pin To Net: NetName=RAM_SPI_nSC Pin=U5-7
+Added Pin To Net: NetName=SPI_MISO Pin=U5-8
+Added Pin To Net: NetName=GND Pin=U5-10
+Added Pin To Net: NetName=SPI_MOSI Pin=U5-15
+Added Pin To Net: NetName=SPI_SCK Pin=U5-16
+Added Member To Class: ClassName=USB Member=Component J6 HEADER 8x1
+Added Member To Class: ClassName=IO Member=Component U4 S25FS128SAGMFI100
+Added Member To Class: ClassName=IO Member=Component U5 MX25L25645GMI-08G

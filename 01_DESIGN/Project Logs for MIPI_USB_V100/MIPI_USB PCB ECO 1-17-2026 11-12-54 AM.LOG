@@ -1,0 +1,14 @@
+Removed Pin From Net: NetName=GND Pin=SW1-1
+Removed Pin From Net: NetName=nRESET Pin=SW1-2
+Removed Pin From Net: NetName=GND Pin=SW1-3
+Removed Pin From Net: NetName=nRESET Pin=SW1-4
+Removed Pin From Net: NetName=GND Pin=SW2-1
+Removed Pin From Net: NetName=PROGRAMN Pin=SW2-2
+Removed Pin From Net: NetName=GND Pin=SW2-3
+Removed Pin From Net: NetName=PROGRAMN Pin=SW2-4
+Added Component: Designator=SW1(SW1-SMD)
+Added Component: Designator=SW2(SW1-SMD)
+Added Pin To Net: NetName=nRESET Pin=SW1-1
+Added Pin To Net: NetName=GND Pin=SW1-2
+Added Pin To Net: NetName=PROGRAMN Pin=SW2-1
+Added Pin To Net: NetName=GND Pin=SW2-2

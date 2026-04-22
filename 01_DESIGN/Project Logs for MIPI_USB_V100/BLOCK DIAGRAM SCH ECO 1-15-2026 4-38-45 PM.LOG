@@ -1,0 +1,7 @@
+Remove Pin=J8-3 From Net=F_JTAG_TDI
+Remove Pin=J8-4 From Net=F_JTAG_TDO
+Remove Pin=J8-5 From Net=F_JTAG_TMS
+Remove Pin=J8-6 From Net=F_JTAG_TCK
+Remove Pin=J8-7 From Net=DONE
+Remove Pin=J8-8 From Net=INITN
+Remove Pin=J8-9 From Net=PROGRAMN

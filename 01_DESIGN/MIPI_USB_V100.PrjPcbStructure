@@ -1,0 +1,13 @@
+Record=TopLevelDocument|FileName=BLOCK DIAGRAM.SchDoc|SheetNumber=2
+Record=NoMainPathDocument|SourceDocument=BLOCK DIAGRAM.SchDoc|FileName=COVER PAGE.SchDoc|SheetNumber=1
+Record=NoMainPathDocument|SourceDocument=BLOCK DIAGRAM.SchDoc|FileName=DEBUG.SchDoc|SheetNumber=13
+Record=NoMainPathDocument|SourceDocument=BLOCK DIAGRAM.SchDoc|FileName=FPGA_GPIF.SchDoc|SheetNumber=8
+Record=NoMainPathDocument|SourceDocument=BLOCK DIAGRAM.SchDoc|FileName=FPGA_POWER.SchDoc|SheetNumber=12
+Record=NoMainPathDocument|SourceDocument=BLOCK DIAGRAM.SchDoc|FileName=FPGA_SDRAM.SchDoc|SheetNumber=9
+Record=NoMainPathDocument|SourceDocument=BLOCK DIAGRAM.SchDoc|FileName=INDEX.SchDoc|SheetNumber=3
+Record=NoMainPathDocument|SourceDocument=BLOCK DIAGRAM.SchDoc|FileName=IO.SchDoc|SheetNumber=7
+Record=NoMainPathDocument|SourceDocument=BLOCK DIAGRAM.SchDoc|FileName=MCU.SchDoc|SheetNumber=6
+Record=NoMainPathDocument|SourceDocument=BLOCK DIAGRAM.SchDoc|FileName=OSC.SchDoc|SheetNumber=11
+Record=NoMainPathDocument|SourceDocument=BLOCK DIAGRAM.SchDoc|FileName=POWER.SchDoc|SheetNumber=4
+Record=NoMainPathDocument|SourceDocument=BLOCK DIAGRAM.SchDoc|FileName=SPI.SchDoc|SheetNumber=10
+Record=NoMainPathDocument|SourceDocument=BLOCK DIAGRAM.SchDoc|FileName=USB.SchDoc|SheetNumber=5

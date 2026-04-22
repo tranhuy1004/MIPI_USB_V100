@@ -1,0 +1,408 @@
+Removed Pin From Net: NetName=+5V Pin=C6-2
+Removed Pin From Net: NetName=+5V Pin=C7-2
+Removed Pin From Net: NetName=RAM_nRESET Pin=C12-2
+Removed Pin From Net: NetName=+3.3V Pin=C16-2
+Removed Pin From Net: NetName=+3.3V Pin=C17-1
+Removed Pin From Net: NetName=GND Pin=C17-2
+Removed Pin From Net: NetName=+3.3V Pin=C18-2
+Removed Pin From Net: NetName=+3.3V Pin=C19-2
+Removed Pin From Net: NetName=+3.3V Pin=C20-1
+Removed Pin From Net: NetName=GND Pin=C20-2
+Removed Pin From Net: NetName=+3.3V Pin=C22-2
+Removed Pin From Net: NetName=+5V Pin=D1-1
+Removed Pin From Net: NetName=GND Pin=D1-2
+Removed Pin From Net: NetName=GND Pin=J2-1
+Removed Pin From Net: NetName=CAM_D0_N Pin=J2-2
+Removed Pin From Net: NetName=CAM_D0_P Pin=J2-3
+Removed Pin From Net: NetName=CAM_D1_N Pin=J2-4
+Removed Pin From Net: NetName=CAM_D1_P Pin=J2-5
+Removed Pin From Net: NetName=CAM_CK_N Pin=J2-6
+Removed Pin From Net: NetName=CAM_CK_P Pin=J2-7
+Removed Pin From Net: NetName=CAM_SCL Pin=J2-10
+Removed Pin From Net: NetName=CAM_SDA Pin=J2-11
+Removed Pin From Net: NetName=CAM_SW_SCL Pin=J2-12
+Removed Pin From Net: NetName=CAM_SW_SDA Pin=J2-13
+Removed Pin From Net: NetName=GND Pin=J2-14
+Removed Pin From Net: NetName=+5V Pin=J2-15
+Removed Pin From Net: NetName=GND Pin=J2-M1
+Removed Pin From Net: NetName=GND Pin=J2-M2
+Removed Pin From Net: NetName=+5V Pin=JP1-2
+Removed Pin From Net: NetName=+5V Pin=R3-2
+Removed Pin From Net: NetName=+5V Pin=R4-2
+Removed Pin From Net: NetName=GND Pin=R6-1
+Removed Pin From Net: NetName=RAM_nRESET Pin=R8-1
+Removed Pin From Net: NetName=+3.3V Pin=R8-2
+Removed Pin From Net: NetName=MCU_MIPI_D0_N Pin=R16-1
+Removed Pin From Net: NetName=CAM_D0_N Pin=R16-2
+Removed Pin From Net: NetName=MCU_MIPI_D0_P Pin=R17-1
+Removed Pin From Net: NetName=CAM_D0_P Pin=R17-2
+Removed Pin From Net: NetName=MCU_MIPI_D1_N Pin=R18-1
+Removed Pin From Net: NetName=CAM_D1_N Pin=R18-2
+Removed Pin From Net: NetName=MCU_MIPI_D1_P Pin=R19-1
+Removed Pin From Net: NetName=CAM_D1_P Pin=R19-2
+Removed Pin From Net: NetName=MCU_MIPI_CLK_N Pin=R20-1
+Removed Pin From Net: NetName=CAM_CK_N Pin=R20-2
+Removed Pin From Net: NetName=MCU_MIPI_CLK_P Pin=R21-1
+Removed Pin From Net: NetName=CAM_CK_P Pin=R21-2
+Removed Pin From Net: NetName=+3.3V Pin=R22-1
+Removed Pin From Net: NetName=NetR23_2 Pin=R26-1
+Removed Pin From Net: NetName=I2C_SCL Pin=R26-2
+Removed Pin From Net: NetName=CAM_SW_SCL Pin=R27-1
+Removed Pin From Net: NetName=NetR25_2 Pin=R27-2
+Removed Pin From Net: NetName=I2C_SDA Pin=R28-2
+Removed Pin From Net: NetName=CAM_SW_SDA Pin=R29-1
+Removed Pin From Net: NetName=NetR24_2 Pin=R29-2
+Removed Pin From Net: NetName=I2C_EN1 Pin=R30-2
+Removed Pin From Net: NetName=GND Pin=R31-1
+Removed Pin From Net: NetName=+3.3V Pin=R35-1
+Removed Pin From Net: NetName=+3.3V Pin=R36-1
+Removed Pin From Net: NetName=I2C_SCL Pin=R39-2
+Removed Pin From Net: NetName=CAM_SCL Pin=R40-1
+Removed Pin From Net: NetName=NetR38_2 Pin=R40-2
+Removed Pin From Net: NetName=I2C_SDA Pin=R41-2
+Removed Pin From Net: NetName=CAM_SDA Pin=R42-1
+Removed Pin From Net: NetName=NetR37_2 Pin=R42-2
+Removed Pin From Net: NetName=I2C_EN2 Pin=R43-2
+Removed Pin From Net: NetName=GND Pin=R44-1
+Removed Pin From Net: NetName=+5V Pin=U2-6
+Removed Pin From Net: NetName=GND Pin=U2-8
+Removed Pin From Net: NetName=+3.3V Pin=U5-1
+Removed Pin From Net: NetName=NetR23_2 Pin=U5-2
+Removed Pin From Net: NetName=GND Pin=U5-4
+Removed Pin From Net: NetName=NetR24_2 Pin=U5-6
+Removed Pin From Net: NetName=NetR25_2 Pin=U5-7
+Removed Pin From Net: NetName=+3.3V Pin=U5-8
+Removed Pin From Net: NetName=NetR32_1 Pin=U6-1
+Removed Pin From Net: NetName=GND Pin=U6-2
+Removed Pin From Net: NetName=GND Pin=U6-3
+Removed Pin From Net: NetName=CLK_IN Pin=U6-4
+Removed Pin From Net: NetName=+3.3V Pin=U6-5
+Removed Pin From Net: NetName=GND Pin=U6-6
+Removed Pin From Net: NetName=NetR32_1 Pin=U7-1
+Removed Pin From Net: NetName=GND Pin=U7-2
+Removed Pin From Net: NetName=GND Pin=U7-3
+Removed Pin From Net: NetName=CLK_REF Pin=U7-4
+Removed Pin From Net: NetName=+3.3V Pin=U7-5
+Removed Pin From Net: NetName=GND Pin=U7-6
+Removed Pin From Net: NetName=+3.3V Pin=U8-1
+Removed Pin From Net: NetName=GND Pin=U8-4
+Removed Pin From Net: NetName=NetR37_2 Pin=U8-6
+Removed Pin From Net: NetName=NetR38_2 Pin=U8-7
+Removed Pin From Net: NetName=+3.3V Pin=U8-8
+Removed Member From Class: ClassName=POWER Member=C6
+Removed Member From Class: ClassName=POWER Member=C7
+Removed Member From Class: ClassName=POWER Member=C8
+Removed Member From Class: ClassName=POWER Member=C9
+Removed Member From Class: ClassName=POWER Member=C10
+Removed Member From Class: ClassName=MCU Member=C11
+Removed Member From Class: ClassName=MCU Member=C12
+Removed Member From Class: ClassName=MCU Member=C16
+Removed Member From Class: ClassName=MCU Member=C17
+Removed Member From Class: ClassName=MCU Member=C18
+Removed Member From Class: ClassName=MCU Member=C19
+Removed Member From Class: ClassName=MCU Member=C20
+Removed Member From Class: ClassName=MCU Member=C21
+Removed Member From Class: ClassName=MCU Member=C22
+Removed Member From Class: ClassName=POWER Member=D1
+Removed Member From Class: ClassName=MCU Member=J1
+Removed Member From Class: ClassName=MCU Member=J2
+Removed Member From Class: ClassName=MCU Member=J3
+Removed Member From Class: ClassName=MCU Member=J4
+Removed Member From Class: ClassName=MCU Member=J5
+Removed Member From Class: ClassName=MCU Member=J6
+Removed Member From Class: ClassName=POWER Member=JP1
+Removed Member From Class: ClassName=POWER Member=R1
+Removed Member From Class: ClassName=POWER Member=R3
+Removed Member From Class: ClassName=POWER Member=R4
+Removed Member From Class: ClassName=POWER Member=R5
+Removed Member From Class: ClassName=POWER Member=R6
+Removed Member From Class: ClassName=POWER Member=R7
+Removed Member From Class: ClassName=MCU Member=R8
+Removed Member From Class: ClassName=MCU Member=R9
+Removed Member From Class: ClassName=MCU Member=R10
+Removed Member From Class: ClassName=MCU Member=R33
+Removed Member From Class: ClassName=MCU Member=R34
+Removed Member From Class: ClassName=MCU Member=SW1
+Removed Member From Class: ClassName=POWER Member=U2
+Removed Member From Class: ClassName=MCU Member=U4
+Removed Member From Class: ClassName=MCU Member=U8
+Change Component Footprint: Designator=C18 Old Footprint=CAP_C_1005X60 New Footprint=CAP_C_1608X80
+Change Component Footprint: Designator=C6 Old Footprint=CAP_C_3225X80 New Footprint=CAP_C_1608X80
+Change Component Footprint: Designator=C7 Old Footprint=CAP_C_3225X80 New Footprint=CAP_C_1608X80
+Change Component Footprint: Designator=J2 Old Footprint=MOLEX_0533981571 New Footprint=JST_B2B-XH-A
+Change Component Footprint: Designator=R32 Old Footprint=RES_C_1005X40 New Footprint=RES_C_1608X60
+Change Component Footprint: Designator=R8 Old Footprint=RES_C_1608X60 New Footprint=RES_C_1005X40
+Change Component Footprint: Designator=U6 Old Footprint=SOT65P210X110-6N New Footprint=TSOP8
+Change Component Footprint: Designator=U7 Old Footprint=SOT65P210X110-6N New Footprint=TSOP8
+Change Component Footprint: Designator=U2 Old Footprint=VQFN-HR-10 New Footprint=SOT95P280X145-6N
+Change Component Comment : Designator=C18 Old Comment=0.22uF/16V New Comment=0.1uF/10V
+Change Component Comment : Designator=R7 Old Comment=1.6k New Comment=DNP/10k
+Change Component Comment : Designator=C8 Old Comment=1uF/20V New Comment=0.1uF/10V
+Change Component Comment : Designator=C9 Old Comment=2.2nF/10V New Comment=0.1uF/10V
+Change Component Comment : Designator=C10 Old Comment=2.2nF/10V New Comment=0.1uF/10V
+Change Component Comment : Designator=R22 Old Comment=4.7k New Comment=10k
+Change Component Comment : Designator=R35 Old Comment=4.7k New Comment=10k
+Change Component Comment : Designator=R36 Old Comment=4.7k New Comment=10k
+Change Component Comment : Designator=R31 Old Comment=10k New Comment=22R
+Change Component Comment : Designator=R44 Old Comment=10k New Comment=22R
+Change Component Comment : Designator=R8 Old Comment=10k New Comment=DNP/0R
+Change Component Comment : Designator=R26 Old Comment=22R New Comment=4.7k
+Change Component Comment : Designator=R39 Old Comment=22R New Comment=4.7k
+Change Component Comment : Designator=R40 Old Comment=22R New Comment=4.7k
+Change Component Comment : Designator=R21 Old Comment=22R New Comment=10k
+Change Component Comment : Designator=R27 Old Comment=22R New Comment=10k
+Change Component Comment : Designator=R3 Old Comment=47k New Comment=10k
+Change Component Comment : Designator=R4 Old Comment=47k New Comment=DNP/10k
+Change Component Comment : Designator=C6 Old Comment=100uF/20V New Comment=0.1uF/10V
+Change Component Comment : Designator=C7 Old Comment=100uF/20V New Comment=0.1uF/10V
+Change Component Comment : Designator=R6 Old Comment=133k New Comment=10k
+Change Component Comment : Designator=R1 Old Comment=470k New Comment=DNP/10k
+Change Component Comment : Designator=R5 Old Comment=470k New Comment=DNP/10k
+Change Component Comment : Designator=J2 Old Comment=HEADER New Comment=Header 2x1
+Change Component Comment : Designator=U6 Old Comment=NL7SZ97DFT2G-Q New Comment=PCA9508DP,118
+Change Component Comment : Designator=U7 Old Comment=NL7SZ97DFT2G-Q New Comment=PCA9508DP,118
+Change Comment: Unknown Component : U5
+Change Component Comment : Designator=U2 Old Comment=TPS259470ARPWR New Comment=SN74LVC2G17DBVR
+Change component parameters: Designator = "C18" ("C18"); Footprint = "CAP_C_1005X60"; UniqueID = "\PPQEOKUI" ("\PPQEOKUI")
+Change component parameters: Designator = "R8" ("R8"); Footprint = "RES_C_1608X60"; UniqueID = "\HAHAEOTE" ("\HAHAEOTE")
+Change component parameters (AddParameter): Name = "Class"; Value = "Passive"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Published"; Value = "08/06/2000"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Publisher"; Value = "Altium Hobart Technology Centre"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R32" ("R32"); Footprint = "RES_C_1005X40"; UniqueID = "\UQFWGWKH" ("\UQFWGWKH")
+Added Component: Designator=C13(CAP_C_1608X80)
+Added Component: Designator=C14(CAP_C_1608X80)
+Added Component: Designator=C15(CAP_C_1608X80)
+Added Component: Designator=C23(CAP_C_1608X80)
+Added Component: Designator=C24(CAP_C_1608X80)
+Added Component: Designator=C25(CAP_C_1608X80)
+Added Component: Designator=C26(CAP_C_1608X80)
+Added Component: Designator=C27(CAP_C_1608X80)
+Added Component: Designator=C28(CAP_C_1608X80)
+Added Component: Designator=C29(CAP_C_1608X80)
+Added Component: Designator=C30(CAP_C_1608X80)
+Added Component: Designator=C31(CAP_C_1608X80)
+Added Component: Designator=C32(CAP_C_1608X80)
+Added Component: Designator=J7(MOLEX_0533981571)
+Added Component: Designator=R11(RES_C_1005X40)
+Add component (AddParameter): Name = "Class"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "08/06/2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Hobart Technology Centre"; VariantName = "[No Variations]"
+Added Component: Designator=R12(RES_C_1608X60)
+Added Component: Designator=R13(RES_C_1005X40)
+Add component (AddParameter): Name = "Class"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "08/06/2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Hobart Technology Centre"; VariantName = "[No Variations]"
+Added Component: Designator=R14(RES_C_1608X60)
+Added Component: Designator=R15(RES_C_1608X60)
+Added Component: Designator=R45(RES_C_1608X60)
+Added Component: Designator=R46(RES_C_1608X60)
+Add component: Footprint Not Found OSC_ECS-2520S25-250-FN-TR
+Add component: Footprint Not Found OSC_ECS-327ATQMV-AS-TR
+Added Pin To Net: NetName=+3.3V Pin=C6-2
+Added Pin To Net: NetName=+3.3V Pin=C7-2
+Added Pin To Net: NetName=+3.3V Pin=C8-2
+Added Pin To Net: NetName=+3.3V Pin=C9-2
+Added Pin To Net: NetName=+3.3V Pin=C10-2
+Added Pin To Net: NetName=+3.3V Pin=C12-2
+Added Pin To Net: NetName=GND Pin=C13-1
+Added Pin To Net: NetName=+3.3V Pin=C13-2
+Added Pin To Net: NetName=GND Pin=C14-1
+Added Pin To Net: NetName=+1.2V Pin=C14-2
+Added Pin To Net: NetName=GND Pin=C15-1
+Added Pin To Net: NetName=+1.2V Pin=C15-2
+Added Pin To Net: NetName=+1.2V Pin=C16-2
+Added Pin To Net: NetName=GND Pin=C17-1
+Added Pin To Net: NetName=+1.2V Pin=C17-2
+Added Pin To Net: NetName=+1.2V Pin=C18-2
+Added Pin To Net: NetName=+1.2V Pin=C19-2
+Added Pin To Net: NetName=GND Pin=C20-1
+Added Pin To Net: NetName=+1.2V Pin=C20-2
+Added Pin To Net: NetName=+1.2V Pin=C22-2
+Added Pin To Net: NetName=GND Pin=C23-1
+Added Pin To Net: NetName=+1.2V Pin=C23-2
+Added Pin To Net: NetName=GND Pin=C24-1
+Added Pin To Net: NetName=+1.2V Pin=C24-2
+Added Pin To Net: NetName=GND Pin=C25-1
+Added Pin To Net: NetName=+3.3V Pin=C25-2
+Added Pin To Net: NetName=GND Pin=C26-1
+Added Pin To Net: NetName=+3.3V Pin=C26-2
+Added Pin To Net: NetName=GND Pin=C27-1
+Added Pin To Net: NetName=+3.3V Pin=C27-2
+Added Pin To Net: NetName=+3.3V Pin=C28-1
+Added Pin To Net: NetName=GND Pin=C28-2
+Added Pin To Net: NetName=GND Pin=C29-1
+Added Pin To Net: NetName=+3.3V Pin=C29-2
+Added Pin To Net: NetName=GND Pin=C30-1
+Added Pin To Net: NetName=RAM_nRESET Pin=C30-2
+Added Pin To Net: NetName=GND Pin=C31-1
+Added Pin To Net: NetName=+3.3V Pin=C31-2
+Added Pin To Net: NetName=+3.3V Pin=C32-1
+Added Pin To Net: NetName=GND Pin=C32-2
+Added Pin To Net: NetName=+5V Pin=J1-1
+Added Pin To Net: NetName=+5V Pin=J2-1
+Added Pin To Net: NetName=GND Pin=J2-2
+Added Pin To Net: NetName=+5V Pin=J3-1
+Added Pin To Net: NetName=GND Pin=J7-1
+Added Pin To Net: NetName=CAM_D0_N Pin=J7-2
+Added Pin To Net: NetName=CAM_D0_P Pin=J7-3
+Added Pin To Net: NetName=CAM_D1_N Pin=J7-4
+Added Pin To Net: NetName=CAM_D1_P Pin=J7-5
+Added Pin To Net: NetName=CAM_CK_N Pin=J7-6
+Added Pin To Net: NetName=CAM_CK_P Pin=J7-7
+Added Pin To Net: NetName=CAM_SCL Pin=J7-10
+Added Pin To Net: NetName=CAM_SDA Pin=J7-11
+Added Pin To Net: NetName=CAM_SW_SCL Pin=J7-12
+Added Pin To Net: NetName=CAM_SW_SDA Pin=J7-13
+Added Pin To Net: NetName=GND Pin=J7-14
+Added Pin To Net: NetName=+5V Pin=J7-15
+Added Pin To Net: NetName=GND Pin=J7-M1
+Added Pin To Net: NetName=GND Pin=J7-M2
+Added Pin To Net: NetName=+3.3V Pin=R1-2
+Added Pin To Net: NetName=GND Pin=R3-1
+Added Pin To Net: NetName=+3.3V Pin=R4-2
+Added Pin To Net: NetName=GND Pin=R5-1
+Added Pin To Net: NetName=+3.3V Pin=R6-2
+Added Pin To Net: NetName=CLK_IN Pin=R8-1
+Added Pin To Net: NetName=+3.3V Pin=R12-1
+Added Pin To Net: NetName=CLK_REF Pin=R13-1
+Added Pin To Net: NetName=+3.3V Pin=R14-1
+Added Pin To Net: NetName=MCU_MIPI_D0_N Pin=R15-1
+Added Pin To Net: NetName=CAM_D0_N Pin=R15-2
+Added Pin To Net: NetName=MCU_MIPI_D0_P Pin=R16-1
+Added Pin To Net: NetName=CAM_D0_P Pin=R16-2
+Added Pin To Net: NetName=MCU_MIPI_D1_N Pin=R17-1
+Added Pin To Net: NetName=CAM_D1_N Pin=R17-2
+Added Pin To Net: NetName=MCU_MIPI_D1_P Pin=R18-1
+Added Pin To Net: NetName=CAM_D1_P Pin=R18-2
+Added Pin To Net: NetName=MCU_MIPI_CLK_N Pin=R19-1
+Added Pin To Net: NetName=CAM_CK_N Pin=R19-2
+Added Pin To Net: NetName=MCU_MIPI_CLK_P Pin=R20-1
+Added Pin To Net: NetName=CAM_CK_P Pin=R20-2
+Added Pin To Net: NetName=SPI_nSC Pin=R21-1
+Added Pin To Net: NetName=+3.3V Pin=R21-2
+Added Pin To Net: NetName=+3.3V Pin=R22-2
+Added Pin To Net: NetName=+3.3V Pin=R26-1
+Added Pin To Net: NetName=RAM_nRESET Pin=R27-1
+Added Pin To Net: NetName=+3.3V Pin=R27-2
+Added Pin To Net: NetName=NetR24_2 Pin=R28-1
+Added Pin To Net: NetName=I2C_SCL Pin=R28-2
+Added Pin To Net: NetName=CAM_SW_SCL Pin=R29-1
+Added Pin To Net: NetName=NetR23_2 Pin=R30-1
+Added Pin To Net: NetName=I2C_SDA Pin=R30-2
+Added Pin To Net: NetName=CAM_SW_SDA Pin=R31-1
+Added Pin To Net: NetName=NetR25_2 Pin=R31-2
+Added Pin To Net: NetName=I2C_EN1 Pin=R32-2
+Added Pin To Net: NetName=GND Pin=R35-1
+Added Pin To Net: NetName=NetR32_1 Pin=R35-2
+Added Pin To Net: NetName=+3.3V Pin=R36-2
+Added Pin To Net: NetName=+3.3V Pin=R39-1
+Added Pin To Net: NetName=+3.3V Pin=R40-1
+Added Pin To Net: NetName=NetR38_2 Pin=R41-1
+Added Pin To Net: NetName=I2C_SCL Pin=R41-2
+Added Pin To Net: NetName=CAM_SCL Pin=R42-1
+Added Pin To Net: NetName=NetR37_2 Pin=R43-1
+Added Pin To Net: NetName=I2C_SDA Pin=R43-2
+Added Pin To Net: NetName=CAM_SDA Pin=R44-1
+Added Pin To Net: NetName=I2C_EN2 Pin=R45-2
+Added Pin To Net: NetName=GND Pin=R46-1
+Added Pin To Net: NetName=GND Pin=U2-2
+Added Pin To Net: NetName=CLK_REF Pin=U2-4
+Added Pin To Net: NetName=+3.3V Pin=U2-5
+Added Pin To Net: NetName=CLK_IN Pin=U2-6
+Add Pin To Net: Unknown Pin: Pin U3-1
+Add Pin To Net: Unknown Pin: Pin U3-2
+Add Pin To Net: Unknown Pin: Pin U3-4
+Add Pin To Net: Unknown Pin: Pin U3-5
+Add Pin To Net: Unknown Pin: Pin U3-6
+Add Pin To Net: Unknown Pin: Pin U3-8
+Add Pin To Net: Unknown Pin: Pin U5-2
+Add Pin To Net: Unknown Pin: Pin U5-3
+Add Pin To Net: Unknown Pin: Pin U5-8
+Add Pin To Net: Unknown Pin: Pin U5-10
+Add Pin To Net: Unknown Pin: Pin U5-15
+Add Pin To Net: Unknown Pin: Pin U5-16
+Added Pin To Net: NetName=+3.3V Pin=U6-1
+Added Pin To Net: NetName=NetR24_2 Pin=U6-2
+Added Pin To Net: NetName=NetR23_2 Pin=U6-3
+Added Pin To Net: NetName=GND Pin=U6-4
+Added Pin To Net: NetName=NetR32_1 Pin=U6-5
+Added Pin To Net: NetName=NetR25_2 Pin=U6-6
+Added Pin To Net: NetName=+3.3V Pin=U6-8
+Added Pin To Net: NetName=+3.3V Pin=U7-1
+Added Pin To Net: NetName=NetR38_2 Pin=U7-2
+Added Pin To Net: NetName=NetR37_2 Pin=U7-3
+Added Pin To Net: NetName=GND Pin=U7-4
+Added Pin To Net: NetName=+3.3V Pin=U7-8
+Add Pin To Net: Unknown Pin: Pin Y1-2
+Add Pin To Net: Unknown Pin: Pin Y1-4
+Add Pin To Net: Unknown Pin: Pin Y2-2
+Add Pin To Net: Unknown Pin: Pin Y2-4
+Added Pin To Net: NetName=CLK_19M2 Pin=R11-2
+Added Net: Name=CLK_19M2
+Added Pin To Net: NetName=CLK_32768 Pin=U4-D6
+Added Net: Name=CLK_32768
+Added Pin To Net: NetName=NetR8_2 Pin=R8-2
+Added Pin To Net: NetName=NetR8_2 Pin=R11-1
+Added Pin To Net: NetName=NetR8_2 Pin=R13-2
+Added Pin To Net: NetName=NetR8_2 Pin=U2-1
+Added Pin To Net: NetName=NetR8_2 Pin=U2-3
+Added Net: Name=NetR8_2
+Added Pin To Net: NetName=NetR12_2 Pin=R12-2
+Added Net: Name=NetR12_2
+Added Pin To Net: NetName=NetR14_2 Pin=R14-2
+Added Net: Name=NetR14_2
+Added Pin To Net: NetName=NetR22_1 Pin=R22-1
+Added Net: Name=NetR22_1
+Added Pin To Net: NetName=NetR26_2 Pin=R26-2
+Added Pin To Net: NetName=NetR26_2 Pin=R29-2
+Added Pin To Net: NetName=NetR26_2 Pin=U6-7
+Added Net: Name=NetR26_2
+Added Pin To Net: NetName=NetR39_2 Pin=R39-2
+Added Pin To Net: NetName=NetR39_2 Pin=R44-2
+Added Pin To Net: NetName=NetR39_2 Pin=U7-6
+Added Net: Name=NetR39_2
+Added Pin To Net: NetName=NetR40_2 Pin=R40-2
+Added Pin To Net: NetName=NetR40_2 Pin=R42-2
+Added Pin To Net: NetName=NetR40_2 Pin=U7-7
+Added Net: Name=NetR40_2
+Added Pin To Net: NetName=NetR45_1 Pin=R45-1
+Added Pin To Net: NetName=NetR45_1 Pin=R46-2
+Added Pin To Net: NetName=NetR45_1 Pin=U7-5
+Added Net: Name=NetR45_1
+Added Pin To Net: NetName=PMODE_0 Pin=J5-8
+Added Pin To Net: NetName=PMODE_0 Pin=R6-1
+Added Pin To Net: NetName=PMODE_0 Pin=R7-2
+Added Pin To Net: NetName=PMODE_0 Pin=U4-G4
+Added Net: Name=PMODE_0
+Added Pin To Net: NetName=PMODE_1 Pin=J5-10
+Added Pin To Net: NetName=PMODE_1 Pin=R4-1
+Added Pin To Net: NetName=PMODE_1 Pin=R5-2
+Added Pin To Net: NetName=PMODE_1 Pin=U4-H4
+Added Net: Name=PMODE_1
+Added Pin To Net: NetName=PMODE_2 Pin=J5-12
+Added Pin To Net: NetName=PMODE_2 Pin=R1-1
+Added Pin To Net: NetName=PMODE_2 Pin=R3-2
+Added Pin To Net: NetName=PMODE_2 Pin=U4-L4
+Added Net: Name=PMODE_2
+Added Pin To Net: NetName=RAM_SPI_nSC Pin=J5-9
+Added Pin To Net: NetName=RAM_SPI_nSC Pin=R36-1
+Added Pin To Net: NetName=RAM_SPI_nSC Pin=U4-E6
+Added Net: Name=RAM_SPI_nSC
+Change Class Name : Old Net Name=MCU New Net Name=IO
+Added Class: Name=MCU
+Added Member To Class: ClassName=IO Member=Component C26 0.1uF/10V
+Added Member To Class: ClassName=IO Member=Component C27 0.1uF/10V
+Added Member To Class: ClassName=IO Member=Component C28 0.1uF/10V
+Added Member To Class: ClassName=IO Member=Component C29 0.1uF/10V
+Added Member To Class: ClassName=IO Member=Component C30 0.1uF/10V
+Added Member To Class: ClassName=IO Member=Component C31 0.1uF/10V
+Added Member To Class: ClassName=IO Member=Component C32 0.1uF/10V
+Added Member To Class: ClassName=POWER Member=Component J2 Header 2x1
+Added Member To Class: ClassName=IO Member=Component J7 HEADER
+Added Member To Class: ClassName=IO Member=Component R15 22R
+Added Member To Class: ClassName=IO Member=Component R45 22R
+Added Member To Class: ClassName=IO Member=Component R46 10k
+Add Class Member: Failed to add class member : Component U3 S25FS128SAGMFI100

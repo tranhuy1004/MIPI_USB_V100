@@ -1,0 +1,39 @@
+Added Component: Designator=J4(Header_254P_7x1)
+Add component: Footprint Not Found SC-88
+Add component: Footprint Not Found SC-88
+Add component: Footprint Not Found OSCDFN250X200X89-4N
+Added Pin To Net: NetName=+3.3V Pin=J4-1
+Added Pin To Net: NetName=GND Pin=J4-2
+Added Pin To Net: NetName=MCU_JTAG_TDI Pin=J4-3
+Added Pin To Net: NetName=MCU_JTAG_TDO Pin=J4-4
+Added Pin To Net: NetName=MCU_JTAG_nTRST Pin=J4-5
+Added Pin To Net: NetName=MCU_JTAG_TMS Pin=J4-6
+Added Pin To Net: NetName=MCU_JTAG_TCK Pin=J4-7
+Add Pin To Net: Unknown Pin: Pin U6-1
+Add Pin To Net: Unknown Pin: Pin U6-2
+Add Pin To Net: Unknown Pin: Pin U6-3
+Add Pin To Net: Unknown Pin: Pin U6-4
+Add Pin To Net: Unknown Pin: Pin U6-5
+Add Pin To Net: Unknown Pin: Pin U6-6
+Add Pin To Net: Unknown Pin: Pin U7-1
+Add Pin To Net: Unknown Pin: Pin U7-2
+Add Pin To Net: Unknown Pin: Pin U7-3
+Add Pin To Net: Unknown Pin: Pin U7-4
+Add Pin To Net: Unknown Pin: Pin U7-5
+Add Pin To Net: Unknown Pin: Pin U7-6
+Add Pin To Net: Unknown Pin: Pin U9-2
+Add Pin To Net: Unknown Pin: Pin U9-3
+Add Pin To Net: Unknown Pin: Pin U9-7
+Add Pin To Net: Unknown Pin: Pin U9-8
+Add Pin To Net: Unknown Pin: Pin U9-10
+Add Pin To Net: Unknown Pin: Pin U9-15
+Add Pin To Net: Unknown Pin: Pin U9-16
+Add Pin To Net: Unknown Pin: Pin X1-1
+Add Pin To Net: Unknown Pin: Pin X1-2
+Add Pin To Net: Unknown Pin: Pin X1-3
+Add Pin To Net: Unknown Pin: Pin X1-4
+Added Member To Class: ClassName=MCU Member=Component J4 JST_6
+Add Class Member: Failed to add class member : Component U6 NL7SZ97DFT2G-Q
+Add Class Member: Failed to add class member : Component U7 NL7SZ97DFT2G-Q
+Add Class Member: Failed to add class member : Component U9 MX25L25645GMI-08G
+Add Class Member: Failed to add class member : Component X1 SG-8101CG 19.4000M-TBGPA0

@@ -1,0 +1,739 @@
+Added Component: Designator=C1(CAP_C_2012X110)
+Added Component: Designator=C2(CAP_C_3225X80)
+Added Component: Designator=C3(CAP_C_3225X80)
+Added Component: Designator=C4(CAP_C_2012X110)
+Added Component: Designator=C5(CAP_C_2012X110)
+Added Component: Designator=C6(CAP_C_1608X80)
+Added Component: Designator=C7(CAP_C_1608X80)
+Added Component: Designator=C8(CAP_C_1608X80)
+Added Component: Designator=C9(CAP_C_1608X80)
+Added Component: Designator=C10(CAP_C_1608X80)
+Added Component: Designator=C11(CAP_C_1608X80)
+Added Component: Designator=C12(CAP_C_1608X80)
+Added Component: Designator=C13(CAP_C_1608X80)
+Added Component: Designator=C14(CAP_C_1608X80)
+Added Component: Designator=C15(CAP_C_1608X80)
+Added Component: Designator=C16(CAP_C_1608X80)
+Added Component: Designator=C17(CAP_C_1608X80)
+Added Component: Designator=C18(CAP_C_1608X80)
+Added Component: Designator=C19(CAP_C_1608X80)
+Added Component: Designator=C20(CAP_C_1608X80)
+Added Component: Designator=C21(CAP_C_1608X80)
+Added Component: Designator=C22(CAP_C_1608X80)
+Added Component: Designator=C23(CAP_C_1608X80)
+Added Component: Designator=C24(CAP_C_1608X80)
+Added Component: Designator=C25(CAP_C_1608X80)
+Added Component: Designator=C26(CAP_C_1608X80)
+Added Component: Designator=C27(CAP_C_1608X80)
+Added Component: Designator=C28(CAP_C_1608X80)
+Added Component: Designator=C29(CAP_C_1608X80)
+Added Component: Designator=C30(CAP_C_1608X80)
+Added Component: Designator=C31(CAP_C_1608X80)
+Added Component: Designator=C32(CAP_C_1608X80)
+Added Component: Designator=C33(CAP_C_1608X80)
+Added Component: Designator=C34(CAP_C_1608X80)
+Added Component: Designator=C35(CAP_C_1608X80)
+Added Component: Designator=D1(SOT95P280X145-6N)
+Add component (AddParameter): Name = "Availability"; Value = "In Stock"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/USBLC6-2SC6/STMicroelectronics/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "STMicroelectronics"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "USBLC6-2SC6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOT-23-6 STMicroelectronics"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Purchase-URL"; Value = "https://pricing.snapeda.com/search/part/USBLC6-2SC6/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/USBLC6-2SC6/STMicroelectronics/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=D2(DIO_RCLAMP0524PATCT)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/RCLAMP0524PATCT/Semtech+Corporation/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Semtech Corporation"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "RCLAMP0524PATCT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "UFDFN-10 Semtech"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/RCLAMP0524PATCT/Semtech+Corporation/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=D3(SOT95P280X145-6N)
+Add component (AddParameter): Name = "Availability"; Value = "In Stock"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/USBLC6-2SC6/STMicroelectronics/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "STMicroelectronics"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "USBLC6-2SC6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOT-23-6 STMicroelectronics"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Purchase-URL"; Value = "https://pricing.snapeda.com/search/part/USBLC6-2SC6/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/USBLC6-2SC6/STMicroelectronics/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=J1(JST_B2B-XH-A)
+Added Component: Designator=J2(DIPSW_416131160803)
+Added Component: Designator=J3(Header_254P_8x2_Z)
+Added Component: Designator=J4(Header_254P_4x1)
+Added Component: Designator=J5(MOLEX_0533981571)
+Added Component: Designator=J7(GCT_USB4056-03-A_REVA2)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "{'manufacturer': u'Global Connector Technology'}"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "USB4056-03-A_REVA2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=J8(47346-0001_MOL)
+Add component (AddParameter): Name = "Mfr_Name"; Value = "Molex Connector Corporation"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = "RefDes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "Type"; VariantName = "[No Variations]"
+Added Component: Designator=J9(Header_254P_7x1)
+Added Component: Designator=JP1(RES_C_1608X60)
+Added Component: Designator=JP2(RES_C_1608X60)
+Added Component: Designator=R1(RES_C_1005X40)
+Add component (AddParameter): Name = "Class"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "08/06/2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Hobart Technology Centre"; VariantName = "[No Variations]"
+Added Component: Designator=R2(RES_C_1608X60)
+Added Component: Designator=R3(RES_C_1608X60)
+Added Component: Designator=R4(RES_C_1608X60)
+Added Component: Designator=R5(RES_C_1608X60)
+Added Component: Designator=R6(RES_C_1608X60)
+Added Component: Designator=R7(RES_C_1608X60)
+Added Component: Designator=R8(RES_C_1005X40)
+Add component (AddParameter): Name = "Class"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "08/06/2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Hobart Technology Centre"; VariantName = "[No Variations]"
+Added Component: Designator=R9(RES_C_1005X40)
+Add component (AddParameter): Name = "Class"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "08/06/2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Hobart Technology Centre"; VariantName = "[No Variations]"
+Added Component: Designator=R10(RES_C_1005X40)
+Add component (AddParameter): Name = "Class"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "08/06/2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Hobart Technology Centre"; VariantName = "[No Variations]"
+Added Component: Designator=R11(RES_C_1005X40)
+Add component (AddParameter): Name = "Class"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "08/06/2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Hobart Technology Centre"; VariantName = "[No Variations]"
+Added Component: Designator=R12(RES_C_1005X40)
+Add component (AddParameter): Name = "Class"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "08/06/2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Hobart Technology Centre"; VariantName = "[No Variations]"
+Added Component: Designator=R13(RES_C_1005X40)
+Add component (AddParameter): Name = "Class"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "08/06/2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Hobart Technology Centre"; VariantName = "[No Variations]"
+Added Component: Designator=R14(RES_C_1005X40)
+Add component (AddParameter): Name = "Class"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "08/06/2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Hobart Technology Centre"; VariantName = "[No Variations]"
+Added Component: Designator=R15(RES_C_1005X40)
+Add component (AddParameter): Name = "Class"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "08/06/2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Hobart Technology Centre"; VariantName = "[No Variations]"
+Added Component: Designator=R16(RES_C_1608X60)
+Added Component: Designator=R17(RES_C_1005X40)
+Add component (AddParameter): Name = "Class"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "08/06/2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Hobart Technology Centre"; VariantName = "[No Variations]"
+Added Component: Designator=R18(RES_C_1608X60)
+Added Component: Designator=R19(RES_C_1608X60)
+Added Component: Designator=R20(RES_C_1608X60)
+Added Component: Designator=R21(RES_C_1608X60)
+Added Component: Designator=R22(RES_C_1608X60)
+Added Component: Designator=R23(RES_C_1608X60)
+Added Component: Designator=R24(RES_C_1608X60)
+Added Component: Designator=R25(RES_C_1608X60)
+Added Component: Designator=R26(RES_C_1608X60)
+Added Component: Designator=R27(RES_C_1608X60)
+Added Component: Designator=R28(RES_C_1608X60)
+Added Component: Designator=R29(RES_C_1608X60)
+Added Component: Designator=R30(RES_C_1608X60)
+Added Component: Designator=R31(RES_C_1608X60)
+Added Component: Designator=R32(RES_C_1005X40)
+Add component (AddParameter): Name = "Class"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "08/06/2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Hobart Technology Centre"; VariantName = "[No Variations]"
+Added Component: Designator=R33(RES_C_1005X40)
+Add component (AddParameter): Name = "Class"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "08/06/2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Hobart Technology Centre"; VariantName = "[No Variations]"
+Added Component: Designator=R34(RES_C_1005X40)
+Add component (AddParameter): Name = "Class"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "08/06/2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Hobart Technology Centre"; VariantName = "[No Variations]"
+Added Component: Designator=R35(RES_C_1005X40)
+Add component (AddParameter): Name = "Class"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "08/06/2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Hobart Technology Centre"; VariantName = "[No Variations]"
+Added Component: Designator=R36(RES_C_1005X40)
+Add component (AddParameter): Name = "Class"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "08/06/2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Hobart Technology Centre"; VariantName = "[No Variations]"
+Added Component: Designator=R37(RES_C_1005X40)
+Add component (AddParameter): Name = "Class"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "08/06/2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Hobart Technology Centre"; VariantName = "[No Variations]"
+Added Component: Designator=R38(RES_C_1608X60)
+Added Component: Designator=R39(RES_C_1608X60)
+Added Component: Designator=R40(RES_C_1005X40)
+Add component (AddParameter): Name = "Class"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "08/06/2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Hobart Technology Centre"; VariantName = "[No Variations]"
+Added Component: Designator=R41(RES_C_1005X40)
+Add component (AddParameter): Name = "Class"; Value = "Passive"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "08/06/2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Hobart Technology Centre"; VariantName = "[No Variations]"
+Added Component: Designator=R42(RES_C_1608X60)
+Added Component: Designator=SW1(TACTSW6x6SM)
+Add component (AddParameter): Name = "CLABCONF0"; Value = "#NAME?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "P/N"; Value = "170B00001S"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PCB Footprint"; Value = "TACTSW6x6SM"; VariantName = "[No Variations]"
+Added Component: Designator=U1(SOT25)
+Added Component: Designator=U2(BGA121CP80P11X11_1000X1000X170N)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/CYUSB3065-BZXC/Infineon/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Cypress Semiconductor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "CYUSB3065-BZXC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "BGA-121 Cypress Semiconductor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/CYUSB3065-BZXC/Infineon/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=U3(SOT95P280X145-6N)
+Added Component: Designator=U6(PG-VQFN-32-803)
+Add component (AddParameter): Name = "Copyright"; Value = "Copyright (C) 2025 Ultra Librarian. All rights reserved."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "Infineon"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "CY7C65215-32LTXI"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = "RefDes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "Type"; VariantName = "[No Variations]"
+Added Component: Designator=VR1(VREG_LM1117MP-3.3/NOPB)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/LM1117MP-3.3/NOPB/Texas+Instruments/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "LM1117MP-3.3/NOPB"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOT-223-4 Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/LM1117MP-3.3/NOPB/Texas+Instruments/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Add component: Footprint Not Found OSC_ECS-2520S25-250-FN-TR
+Add component: Footprint Not Found OSC_ECS-327ATQMV-AS-TR
+Added Pin To Net: NetName=+5V Pin=C1-1
+Added Pin To Net: NetName=GND Pin=C1-2
+Added Pin To Net: NetName=GND Pin=C2-1
+Added Pin To Net: NetName=+3.3V Pin=C2-2
+Added Pin To Net: NetName=GND Pin=C3-1
+Added Pin To Net: NetName=+3.3V Pin=C3-2
+Added Pin To Net: NetName=+3.3V Pin=C4-1
+Added Pin To Net: NetName=GND Pin=C4-2
+Added Pin To Net: NetName=+1.2V Pin=C5-1
+Added Pin To Net: NetName=GND Pin=C5-2
+Added Pin To Net: NetName=GND Pin=C6-1
+Added Pin To Net: NetName=nRESET Pin=C6-2
+Added Pin To Net: NetName=GND Pin=C7-1
+Added Pin To Net: NetName=+3.3V Pin=C7-2
+Added Pin To Net: NetName=GND Pin=C8-1
+Added Pin To Net: NetName=+3.3V Pin=C8-2
+Added Pin To Net: NetName=GND Pin=C9-1
+Added Pin To Net: NetName=+3.3V Pin=C9-2
+Added Pin To Net: NetName=GND Pin=C10-1
+Added Pin To Net: NetName=+3.3V Pin=C10-2
+Added Pin To Net: NetName=GND Pin=C11-1
+Added Pin To Net: NetName=+3.3V Pin=C11-2
+Added Pin To Net: NetName=GND Pin=C12-1
+Added Pin To Net: NetName=+3.3V Pin=C12-2
+Added Pin To Net: NetName=GND Pin=C13-1
+Added Pin To Net: NetName=+3.3V Pin=C13-2
+Added Pin To Net: NetName=GND Pin=C14-1
+Added Pin To Net: NetName=+3.3V Pin=C14-2
+Added Pin To Net: NetName=GND Pin=C15-1
+Added Pin To Net: NetName=+1.2V Pin=C15-2
+Added Pin To Net: NetName=GND Pin=C16-1
+Added Pin To Net: NetName=+1.2V Pin=C16-2
+Added Pin To Net: NetName=GND Pin=C17-1
+Added Pin To Net: NetName=+1.2V Pin=C17-2
+Added Pin To Net: NetName=GND Pin=C18-1
+Added Pin To Net: NetName=+1.2V Pin=C18-2
+Added Pin To Net: NetName=GND Pin=C19-1
+Added Pin To Net: NetName=+1.2V Pin=C19-2
+Added Pin To Net: NetName=GND Pin=C20-1
+Added Pin To Net: NetName=+1.2V Pin=C20-2
+Added Pin To Net: NetName=GND Pin=C21-1
+Added Pin To Net: NetName=+1.2V Pin=C21-2
+Added Pin To Net: NetName=GND Pin=C22-1
+Added Pin To Net: NetName=+1.2V Pin=C22-2
+Added Pin To Net: NetName=GND Pin=C23-1
+Added Pin To Net: NetName=+1.2V Pin=C23-2
+Added Pin To Net: NetName=GND Pin=C24-1
+Added Pin To Net: NetName=+1.2V Pin=C24-2
+Added Pin To Net: NetName=GND Pin=C25-1
+Added Pin To Net: NetName=+3.3V Pin=C25-2
+Added Pin To Net: NetName=GND Pin=C26-1
+Added Pin To Net: NetName=+3.3V Pin=C26-2
+Added Pin To Net: NetName=GND Pin=C27-1
+Added Pin To Net: NetName=+3.3V Pin=C27-2
+Added Pin To Net: NetName=GND Pin=C28-1
+Added Pin To Net: NetName=RAM_nRESET Pin=C28-2
+Added Pin To Net: NetName=GND Pin=C29-1
+Added Pin To Net: NetName=+5V Pin=C29-2
+Added Pin To Net: NetName=GND Pin=C30-1
+Added Pin To Net: NetName=+3.3V Pin=C30-2
+Added Pin To Net: NetName=GND Pin=C31-1
+Added Pin To Net: NetName=+3.3V Pin=C31-2
+Added Pin To Net: NetName=GND Pin=C32-1
+Added Pin To Net: NetName=+5V Pin=C32-2
+Added Pin To Net: NetName=GND Pin=C33-1
+Added Pin To Net: NetName=GND Pin=C34-1
+Added Pin To Net: NetName=GND Pin=C35-1
+Added Pin To Net: NetName=+5V Pin=C35-2
+Added Pin To Net: NetName=USB2.0_D_P Pin=D1-1
+Added Pin To Net: NetName=GND Pin=D1-2
+Added Pin To Net: NetName=USB2.0_D_N Pin=D1-3
+Added Pin To Net: NetName=+5V Pin=D1-5
+Added Pin To Net: NetName=GND Pin=D2-3_8
+Added Pin To Net: NetName=GND Pin=D3-2
+Added Pin To Net: NetName=+5V Pin=D3-5
+Added Pin To Net: NetName=+5V Pin=J1-1
+Added Pin To Net: NetName=GND Pin=J1-2
+Added Pin To Net: NetName=PMODE_0 Pin=J2-1
+Added Pin To Net: NetName=PMODE_1 Pin=J2-3
+Added Pin To Net: NetName=PMODE_2 Pin=J2-5
+Added Pin To Net: NetName=GPIO_24 Pin=J3-2
+Added Pin To Net: NetName=I2C_EN1 Pin=J3-3
+Added Pin To Net: NetName=GPIO_25 Pin=J3-4
+Added Pin To Net: NetName=I2C_EN2 Pin=J3-5
+Added Pin To Net: NetName=GPIO_26 Pin=J3-6
+Added Pin To Net: NetName=RAM_nRESET Pin=J3-7
+Added Pin To Net: NetName=PMODE_0 Pin=J3-8
+Added Pin To Net: NetName=RAM_SPI_nSC Pin=J3-9
+Added Pin To Net: NetName=PMODE_1 Pin=J3-10
+Added Pin To Net: NetName=GPIO_21 Pin=J3-11
+Added Pin To Net: NetName=PMODE_2 Pin=J3-12
+Added Pin To Net: NetName=GPIO_22 Pin=J3-13
+Added Pin To Net: NetName=GPIO_44 Pin=J3-14
+Added Pin To Net: NetName=GPIO_23 Pin=J3-15
+Added Pin To Net: NetName=GPIO_45 Pin=J3-16
+Added Pin To Net: NetName=+3.3V Pin=J4-1
+Added Pin To Net: NetName=GND Pin=J4-4
+Added Pin To Net: NetName=GND Pin=J5-1
+Added Pin To Net: NetName=CAM_D0_N Pin=J5-2
+Added Pin To Net: NetName=CAM_D0_P Pin=J5-3
+Added Pin To Net: NetName=CAM_D1_N Pin=J5-4
+Added Pin To Net: NetName=CAM_D1_P Pin=J5-5
+Added Pin To Net: NetName=CAM_CK_N Pin=J5-6
+Added Pin To Net: NetName=CAM_CK_P Pin=J5-7
+Added Pin To Net: NetName=CAM_SCL Pin=J5-10
+Added Pin To Net: NetName=CAM_SDA Pin=J5-11
+Added Pin To Net: NetName=CAM_SCL Pin=J5-12
+Added Pin To Net: NetName=CAM_SDA Pin=J5-13
+Added Pin To Net: NetName=GND Pin=J5-14
+Added Pin To Net: NetName=+5V Pin=J5-15
+Added Pin To Net: NetName=GND Pin=J5-M1
+Added Pin To Net: NetName=GND Pin=J5-M2
+Add Pin To Net: Unknown Pin: Pin J6-1
+Add Pin To Net: Unknown Pin: Pin J6-2
+Add Pin To Net: Unknown Pin: Pin J6-3
+Add Pin To Net: Unknown Pin: Pin J6-8
+Add Pin To Net: Unknown Pin: Pin J6-M1
+Add Pin To Net: Unknown Pin: Pin J6-M2
+Added Pin To Net: NetName=GND Pin=J7-A1
+Added Pin To Net: NetName=GND Pin=J7-A12
+Added Pin To Net: NetName=GND Pin=J7-B1
+Added Pin To Net: NetName=GND Pin=J7-S1
+Added Pin To Net: NetName=GND Pin=J7-S2
+Added Pin To Net: NetName=GND Pin=J7-S3
+Added Pin To Net: NetName=GND Pin=J7-S4
+Added Pin To Net: NetName=GND Pin=J8-6
+Added Pin To Net: NetName=GND Pin=J8-6
+Added Pin To Net: NetName=GND Pin=J8-6
+Added Pin To Net: NetName=GND Pin=J8-6
+Added Pin To Net: NetName=GND Pin=J8-6
+Added Pin To Net: NetName=GND Pin=J8-6
+Added Pin To Net: NetName=+3.3V Pin=J9-1
+Added Pin To Net: NetName=GND Pin=J9-2
+Added Pin To Net: NetName=MCU_JTAG_TDI Pin=J9-3
+Added Pin To Net: NetName=MCU_JTAG_TDO Pin=J9-4
+Added Pin To Net: NetName=MCU_JTAG_nTRST Pin=J9-5
+Added Pin To Net: NetName=MCU_JTAG_TMS Pin=J9-6
+Added Pin To Net: NetName=MCU_JTAG_TCK Pin=J9-7
+Added Pin To Net: NetName=+5V Pin=JP1-1
+Added Pin To Net: NetName=+5V Pin=JP2-1
+Added Pin To Net: NetName=+3.3V Pin=R1-2
+Added Pin To Net: NetName=nRESET Pin=R2-1
+Added Pin To Net: NetName=+3.3V Pin=R2-2
+Added Pin To Net: NetName=+3.3V Pin=R3-2
+Added Pin To Net: NetName=+3.3V Pin=R4-2
+Added Pin To Net: NetName=GND Pin=R5-2
+Added Pin To Net: NetName=CAM_SCL Pin=R6-1
+Added Pin To Net: NetName=+3.3V Pin=R6-2
+Added Pin To Net: NetName=CAM_SDA Pin=R7-1
+Added Pin To Net: NetName=+3.3V Pin=R7-2
+Added Pin To Net: NetName=CLK_IN Pin=R8-1
+Added Pin To Net: NetName=NetR8_2 Pin=R8-2
+Added Pin To Net: NetName=NetR12_2 Pin=R12-2
+Added Pin To Net: NetName=NetR14_2 Pin=R14-2
+Added Pin To Net: NetName=NetR8_2 Pin=R15-1
+Added Pin To Net: NetName=CLK_19M2 Pin=R15-2
+Added Pin To Net: NetName=+3.3V Pin=R16-1
+Added Pin To Net: NetName=CLK_REF Pin=R17-1
+Added Pin To Net: NetName=NetR8_2 Pin=R17-2
+Added Pin To Net: NetName=GND Pin=R18-1
+Added Pin To Net: NetName=UART_TX Pin=R19-1
+Added Pin To Net: NetName=UART_RX Pin=R20-1
+Added Pin To Net: NetName=+3.3V Pin=R21-1
+Added Pin To Net: NetName=MCU_MIPI_D0_N Pin=R22-1
+Added Pin To Net: NetName=CAM_D0_N Pin=R22-2
+Added Pin To Net: NetName=MCU_MIPI_D0_P Pin=R23-1
+Added Pin To Net: NetName=CAM_D0_P Pin=R23-2
+Added Pin To Net: NetName=MCU_MIPI_D1_N Pin=R24-1
+Added Pin To Net: NetName=CAM_D1_N Pin=R24-2
+Added Pin To Net: NetName=MCU_MIPI_D1_P Pin=R25-1
+Added Pin To Net: NetName=CAM_D1_P Pin=R25-2
+Added Pin To Net: NetName=MCU_MIPI_CLK_N Pin=R26-1
+Added Pin To Net: NetName=CAM_CK_N Pin=R26-2
+Added Pin To Net: NetName=MCU_MIPI_CLK_P Pin=R27-1
+Added Pin To Net: NetName=CAM_CK_P Pin=R27-2
+Added Pin To Net: NetName=SPI_nSC Pin=R28-1
+Added Pin To Net: NetName=+3.3V Pin=R28-2
+Added Pin To Net: NetName=+3.3V Pin=R29-2
+Added Pin To Net: NetName=RAM_nRESET Pin=R30-1
+Added Pin To Net: NetName=+3.3V Pin=R30-2
+Added Pin To Net: NetName=RAM_SPI_nSC Pin=R31-1
+Added Pin To Net: NetName=+3.3V Pin=R31-2
+Added Pin To Net: NetName=USB2.0_D_N Pin=R32-1
+Added Pin To Net: NetName=USB2.0_D_P Pin=R33-1
+Added Pin To Net: NetName=+3.3V Pin=R38-2
+Added Pin To Net: NetName=+3.3V Pin=R39-2
+Added Pin To Net: NetName=CAM_SDA Pin=R40-1
+Added Pin To Net: NetName=NetR40_2 Pin=R40-2
+Added Pin To Net: NetName=CAM_SCL Pin=R41-1
+Added Pin To Net: NetName=GND Pin=R42-1
+Added Pin To Net: NetName=GND Pin=SW1-1
+Added Pin To Net: NetName=nRESET Pin=SW1-2
+Added Pin To Net: NetName=GND Pin=SW1-3
+Added Pin To Net: NetName=nRESET Pin=SW1-4
+Added Pin To Net: NetName=+3.3V Pin=U1-1
+Added Pin To Net: NetName=GND Pin=U1-2
+Added Pin To Net: NetName=+1.2V Pin=U1-5
+Added Pin To Net: NetName=GND Pin=U2-A1
+Added Pin To Net: NetName=+1.2V Pin=U2-A2
+Added Pin To Net: NetName=NetR12_2 Pin=U2-A4
+Added Pin To Net: NetName=NetR14_2 Pin=U2-A5
+Added Pin To Net: NetName=+1.2V Pin=U2-A7
+Added Pin To Net: NetName=GND Pin=U2-A8
+Added Pin To Net: NetName=GPIO_24 Pin=U2-A11
+Added Pin To Net: NetName=+3.3V Pin=U2-B1
+Added Pin To Net: NetName=GND Pin=U2-B2
+Added Pin To Net: NetName=GPIO_23 Pin=U2-B3
+Added Pin To Net: NetName=GPIO_21 Pin=U2-B4
+Added Pin To Net: NetName=+1.2V Pin=U2-B5
+Added Pin To Net: NetName=+3.3V Pin=U2-B6
+Added Pin To Net: NetName=GND Pin=U2-B7
+Added Pin To Net: NetName=GND Pin=U2-B8
+Added Pin To Net: NetName=GND Pin=U2-B9
+Added Pin To Net: NetName=+1.2V Pin=U2-B10
+Added Pin To Net: NetName=MCU_JTAG_nTRST Pin=U2-B11
+Added Pin To Net: NetName=SPI_nSC Pin=U2-C1
+Added Pin To Net: NetName=SPI_MISO Pin=U2-C2
+Added Pin To Net: NetName=+1.2V Pin=U2-C3
+Added Pin To Net: NetName=GPIO_26 Pin=U2-C4
+Added Pin To Net: NetName=nRESET Pin=U2-C5
+Added Pin To Net: NetName=I2C_EN2 Pin=U2-C6
+Added Pin To Net: NetName=RAM_nRESET Pin=U2-C7
+Added Pin To Net: NetName=GPIO_22 Pin=U2-C8
+Added Pin To Net: NetName=GPIO_45 Pin=U2-C9
+Added Pin To Net: NetName=MCU_JTAG_TDO Pin=U2-C10
+Added Pin To Net: NetName=SPI_SCK Pin=U2-D4
+Added Pin To Net: NetName=SPI_MOSI Pin=U2-D5
+Added Pin To Net: NetName=CLK_32768 Pin=U2-D6
+Added Pin To Net: NetName=CLK_IN Pin=U2-D7
+Added Pin To Net: NetName=GND Pin=U2-D8
+Added Pin To Net: NetName=CAM_SCL Pin=U2-D9
+Added Pin To Net: NetName=CAM_SDA Pin=U2-D10
+Added Pin To Net: NetName=I2C_EN1 Pin=U2-D11
+Added Pin To Net: NetName=GND Pin=U2-E2
+Added Pin To Net: NetName=+3.3V Pin=U2-E3
+Added Pin To Net: NetName=UART_RX Pin=U2-E4
+Added Pin To Net: NetName=UART_TX Pin=U2-E5
+Added Pin To Net: NetName=RAM_SPI_nSC Pin=U2-E6
+Added Pin To Net: NetName=MCU_JTAG_TDI Pin=U2-E7
+Added Pin To Net: NetName=MCU_JTAG_TMS Pin=U2-E8
+Added Pin To Net: NetName=+1.2V Pin=U2-E9
+Added Pin To Net: NetName=+5V Pin=U2-E10
+Added Pin To Net: NetName=GND Pin=U2-E11
+Added Pin To Net: NetName=CLK_REF Pin=U2-F2
+Added Pin To Net: NetName=GPIO_44 Pin=U2-F3
+Added Pin To Net: NetName=MCU_JTAG_TCK Pin=U2-F6
+Added Pin To Net: NetName=+1.2V Pin=U2-F11
+Added Pin To Net: NetName=GND Pin=U2-G1
+Added Pin To Net: NetName=PMODE_0 Pin=U2-G4
+Added Pin To Net: NetName=GPIO_25 Pin=U2-G5
+Added Pin To Net: NetName=GND Pin=U2-G11
+Added Pin To Net: NetName=+1.2V Pin=U2-H1
+Added Pin To Net: NetName=PMODE_1 Pin=U2-H4
+Added Pin To Net: NetName=+3.3V Pin=U2-H11
+Added Pin To Net: NetName=MCU_MIPI_D0_P Pin=U2-J5
+Added Pin To Net: NetName=MCU_MIPI_D1_P Pin=U2-J6
+Added Pin To Net: NetName=MCU_MIPI_CLK_P Pin=U2-J7
+Added Pin To Net: NetName=+1.2V Pin=U2-J11
+Added Pin To Net: NetName=GND Pin=U2-K3
+Added Pin To Net: NetName=GND Pin=U2-K4
+Added Pin To Net: NetName=MCU_MIPI_D0_N Pin=U2-K5
+Added Pin To Net: NetName=MCU_MIPI_D1_N Pin=U2-K6
+Added Pin To Net: NetName=MCU_MIPI_CLK_N Pin=U2-K7
+Added Pin To Net: NetName=GND Pin=U2-L1
+Added Pin To Net: NetName=GND Pin=U2-L2
+Added Pin To Net: NetName=GND Pin=U2-L3
+Added Pin To Net: NetName=PMODE_2 Pin=U2-L4
+Added Pin To Net: NetName=+1.2V Pin=U2-L5
+Added Pin To Net: NetName=GND Pin=U2-L6
+Added Pin To Net: NetName=+1.2V Pin=U2-L7
+Added Pin To Net: NetName=+3.3V Pin=U2-L9
+Added Pin To Net: NetName=GND Pin=U2-L11
+Added Pin To Net: NetName=NetR8_2 Pin=U3-1
+Added Pin To Net: NetName=GND Pin=U3-2
+Added Pin To Net: NetName=NetR8_2 Pin=U3-3
+Added Pin To Net: NetName=CLK_REF Pin=U3-4
+Added Pin To Net: NetName=+3.3V Pin=U3-5
+Added Pin To Net: NetName=CLK_IN Pin=U3-6
+Add Pin To Net: Unknown Pin: Pin U4-1
+Add Pin To Net: Unknown Pin: Pin U4-2
+Add Pin To Net: Unknown Pin: Pin U4-4
+Add Pin To Net: Unknown Pin: Pin U4-5
+Add Pin To Net: Unknown Pin: Pin U4-6
+Add Pin To Net: Unknown Pin: Pin U4-8
+Add Pin To Net: Unknown Pin: Pin U5-2
+Add Pin To Net: Unknown Pin: Pin U5-3
+Add Pin To Net: Unknown Pin: Pin U5-7
+Add Pin To Net: Unknown Pin: Pin U5-8
+Add Pin To Net: Unknown Pin: Pin U5-10
+Add Pin To Net: Unknown Pin: Pin U5-15
+Add Pin To Net: Unknown Pin: Pin U5-16
+Added Pin To Net: NetName=+3.3V Pin=U6-1
+Added Pin To Net: NetName=UART_RX Pin=U6-2
+Added Pin To Net: NetName=GND Pin=U6-4
+Added Pin To Net: NetName=MCU_JTAG_TDO Pin=U6-5
+Added Pin To Net: NetName=MCU_JTAG_TDI Pin=U6-6
+Added Pin To Net: NetName=MCU_JTAG_TMS Pin=U6-7
+Added Pin To Net: NetName=MCU_JTAG_TCK Pin=U6-8
+Added Pin To Net: NetName=MCU_JTAG_nTRST Pin=U6-9
+Added Pin To Net: NetName=GND Pin=U6-17
+Added Pin To Net: NetName=+5V Pin=U6-19
+Added Pin To Net: NetName=GND Pin=U6-20
+Added Pin To Net: NetName=+3.3V Pin=U6-23
+Added Pin To Net: NetName=GND Pin=U6-24
+Added Pin To Net: NetName=NetR40_2 Pin=U6-29
+Added Pin To Net: NetName=UART_TX Pin=U6-30
+Added Pin To Net: NetName=GND Pin=U6-33
+Added Pin To Net: NetName=GND Pin=VR1-1
+Added Pin To Net: NetName=+3.3V Pin=VR1-2
+Added Pin To Net: NetName=+5V Pin=VR1-3
+Added Pin To Net: NetName=+3.3V Pin=VR1-4
+Add Pin To Net: Unknown Pin: Pin Y1-2
+Add Pin To Net: Unknown Pin: Pin Y1-3
+Add Pin To Net: Unknown Pin: Pin Y1-4
+Add Pin To Net: Unknown Pin: Pin Y2-2
+Add Pin To Net: Unknown Pin: Pin Y2-3
+Add Pin To Net: Unknown Pin: Pin Y2-4
+Added Pin To Net: NetName=+5V_USB_DEBUG Pin=J8-1
+Added Pin To Net: NetName=+5V_USB_DEBUG Pin=JP2-2
+Added Net: Name=+5V_USB_DEBUG
+Added Pin To Net: NetName=+5V_USBC Pin=J7-A4
+Added Pin To Net: NetName=+5V_USBC Pin=J7-A9
+Added Pin To Net: NetName=+5V_USBC Pin=J7-B4
+Added Pin To Net: NetName=+5V_USBC Pin=J7-B9
+Added Pin To Net: NetName=+5V_USBC Pin=JP1-2
+Added Net: Name=+5V_USBC
+Added Pin To Net: NetName=CONN_USB2.0_D_N Pin=J7-A7
+Added Pin To Net: NetName=CONN_USB2.0_D_N Pin=R32-2
+Added Net: Name=CONN_USB2.0_D_N
+Added Pin To Net: NetName=CONN_USB2.0_D_P Pin=J7-A6
+Added Pin To Net: NetName=CONN_USB2.0_D_P Pin=R33-2
+Added Net: Name=CONN_USB2.0_D_P
+Added Pin To Net: NetName=CONN_USB3.0_SSRX_N Pin=J7-B10
+Added Pin To Net: NetName=CONN_USB3.0_SSRX_N Pin=R37-2
+Added Net: Name=CONN_USB3.0_SSRX_N
+Added Pin To Net: NetName=CONN_USB3.0_SSRX_P Pin=J7-B11
+Added Pin To Net: NetName=CONN_USB3.0_SSRX_P Pin=R36-2
+Added Net: Name=CONN_USB3.0_SSRX_P
+Added Pin To Net: NetName=CONN_USB3.0_SSTX_N Pin=J7-A3
+Added Pin To Net: NetName=CONN_USB3.0_SSTX_N Pin=R34-2
+Added Net: Name=CONN_USB3.0_SSTX_N
+Added Pin To Net: NetName=CONN_USB3.0_SSTX_P Pin=J7-A2
+Added Pin To Net: NetName=CONN_USB3.0_SSTX_P Pin=R35-2
+Added Net: Name=CONN_USB3.0_SSTX_P
+Added Pin To Net: NetName=MCU_USB2.0_D_N Pin=D1-4
+Added Pin To Net: NetName=MCU_USB2.0_D_N Pin=R10-1
+Added Net: Name=MCU_USB2.0_D_N
+Added Pin To Net: NetName=MCU_USB2.0_D_P Pin=D1-6
+Added Pin To Net: NetName=MCU_USB2.0_D_P Pin=R9-1
+Added Net: Name=MCU_USB2.0_D_P
+Added Pin To Net: NetName=NetC33_2 Pin=C33-2
+Added Pin To Net: NetName=NetC33_2 Pin=U6-16
+Added Net: Name=NetC33_2
+Added Pin To Net: NetName=NetC34_2 Pin=C34-2
+Added Pin To Net: NetName=NetC34_2 Pin=R38-1
+Added Pin To Net: NetName=NetC34_2 Pin=U6-18
+Added Net: Name=NetC34_2
+Added Pin To Net: NetName=NetJ2_2 Pin=J2-2
+Added Pin To Net: NetName=NetJ2_2 Pin=R3-1
+Added Net: Name=NetJ2_2
+Added Pin To Net: NetName=NetJ2_4 Pin=J2-4
+Added Pin To Net: NetName=NetJ2_4 Pin=R4-1
+Added Net: Name=NetJ2_4
+Added Pin To Net: NetName=NetJ2_6 Pin=J2-6
+Added Pin To Net: NetName=NetJ2_6 Pin=R5-1
+Added Net: Name=NetJ2_6
+Added Pin To Net: NetName=NetJ4_2 Pin=J4-2
+Added Pin To Net: NetName=NetJ4_2 Pin=R19-2
+Added Net: Name=NetJ4_2
+Added Pin To Net: NetName=NetJ4_3 Pin=J4-3
+Added Pin To Net: NetName=NetJ4_3 Pin=R20-2
+Added Net: Name=NetJ4_3
+Added Pin To Net: NetName=NetR1_1 Pin=R1-1
+Added Pin To Net: NetName=NetR1_1 Pin=U1-3
+Added Net: Name=NetR1_1
+Added Pin To Net: NetName=NetR9_2 Pin=R9-2
+Added Pin To Net: NetName=NetR9_2 Pin=U2-A9
+Added Net: Name=NetR9_2
+Added Pin To Net: NetName=NetR10_2 Pin=R10-2
+Added Pin To Net: NetName=NetR10_2 Pin=U2-A10
+Added Net: Name=NetR10_2
+Added Pin To Net: NetName=NetR11_2 Pin=R11-2
+Added Pin To Net: NetName=NetR11_2 Pin=U2-A3
+Added Net: Name=NetR11_2
+Added Pin To Net: NetName=NetR13_2 Pin=R13-2
+Added Pin To Net: NetName=NetR13_2 Pin=U2-A6
+Added Net: Name=NetR13_2
+Added Pin To Net: NetName=NetR16_2 Pin=R16-2
+Added Net: Name=NetR16_2
+Added Pin To Net: NetName=NetR18_2 Pin=R18-2
+Added Pin To Net: NetName=NetR18_2 Pin=U2-H6
+Added Net: Name=NetR18_2
+Added Pin To Net: NetName=NetR21_2 Pin=R21-2
+Added Net: Name=NetR21_2
+Added Pin To Net: NetName=NetR29_1 Pin=R29-1
+Added Net: Name=NetR29_1
+Added Pin To Net: NetName=NetR39_1 Pin=R39-1
+Added Pin To Net: NetName=NetR39_1 Pin=U6-12
+Added Net: Name=NetR39_1
+Added Pin To Net: NetName=NetR41_2 Pin=R41-2
+Added Pin To Net: NetName=NetR41_2 Pin=U6-28
+Added Net: Name=NetR41_2
+Added Pin To Net: NetName=NetR42_2 Pin=R42-2
+Added Pin To Net: NetName=NetR42_2 Pin=U6-27
+Added Net: Name=NetR42_2
+Added Pin To Net: NetName=USB3.0_SSRX_N Pin=D2-5
+Added Pin To Net: NetName=USB3.0_SSRX_N Pin=D2-6
+Added Pin To Net: NetName=USB3.0_SSRX_N Pin=R11-1
+Added Pin To Net: NetName=USB3.0_SSRX_N Pin=R37-1
+Added Net: Name=USB3.0_SSRX_N
+Added Pin To Net: NetName=USB3.0_SSRX_P Pin=D2-4
+Added Pin To Net: NetName=USB3.0_SSRX_P Pin=D2-7
+Added Pin To Net: NetName=USB3.0_SSRX_P Pin=R12-1
+Added Pin To Net: NetName=USB3.0_SSRX_P Pin=R36-1
+Added Net: Name=USB3.0_SSRX_P
+Added Pin To Net: NetName=USB3.0_SSTX_N Pin=D2-1
+Added Pin To Net: NetName=USB3.0_SSTX_N Pin=D2-10
+Added Pin To Net: NetName=USB3.0_SSTX_N Pin=R13-1
+Added Pin To Net: NetName=USB3.0_SSTX_N Pin=R34-1
+Added Net: Name=USB3.0_SSTX_N
+Added Pin To Net: NetName=USB3.0_SSTX_P Pin=D2-2
+Added Pin To Net: NetName=USB3.0_SSTX_P Pin=D2-9
+Added Pin To Net: NetName=USB3.0_SSTX_P Pin=R14-1
+Added Pin To Net: NetName=USB3.0_SSTX_P Pin=R35-1
+Added Net: Name=USB3.0_SSTX_P
+Added Pin To Net: NetName=USB_DEBUG_D_N Pin=D3-1
+Added Pin To Net: NetName=USB_DEBUG_D_N Pin=J8-2
+Added Net: Name=USB_DEBUG_D_N
+Added Pin To Net: NetName=USB_DEBUG_D_P Pin=D3-3
+Added Pin To Net: NetName=USB_DEBUG_D_P Pin=J8-3
+Added Net: Name=USB_DEBUG_D_P
+Added Pin To Net: NetName=USB_DEBUG_R_D_N Pin=D3-6
+Added Pin To Net: NetName=USB_DEBUG_R_D_N Pin=U6-15
+Added Net: Name=USB_DEBUG_R_D_N
+Added Pin To Net: NetName=USB_DEBUG_R_D_P Pin=D3-4
+Added Pin To Net: NetName=USB_DEBUG_R_D_P Pin=U6-14
+Added Net: Name=USB_DEBUG_R_D_P
+Added Class: Name=USB
+Added Differential Pair: Name=MCU_USB2.0_D
+Added Differential Pair: Name=USB2.0_D
+Added Member To Class: ClassName=POWER Member=Component C1 10uF/20V
+Added Member To Class: ClassName=POWER Member=Component C2 100uF/20V
+Added Member To Class: ClassName=POWER Member=Component C3 100uF/20V
+Added Member To Class: ClassName=POWER Member=Component C4 10uF/20V
+Added Member To Class: ClassName=POWER Member=Component C5 10uF/20V
+Added Member To Class: ClassName=MCU Member=Component C6 0.1uF/10V
+Added Member To Class: ClassName=MCU Member=Component C7 0.1uF/10V
+Added Member To Class: ClassName=MCU Member=Component C8 0.1uF/10V
+Added Member To Class: ClassName=MCU Member=Component C9 0.1uF/10V
+Added Member To Class: ClassName=MCU Member=Component C10 0.1uF/10V
+Added Member To Class: ClassName=MCU Member=Component C11 0.1uF/10V
+Added Member To Class: ClassName=MCU Member=Component C12 0.1uF/10V
+Added Member To Class: ClassName=MCU Member=Component C13 0.1uF/10V
+Added Member To Class: ClassName=MCU Member=Component C14 0.1uF/10V
+Added Member To Class: ClassName=MCU Member=Component C15 0.1uF/10V
+Added Member To Class: ClassName=MCU Member=Component C16 0.1uF/10V
+Added Member To Class: ClassName=MCU Member=Component C17 0.1uF/10V
+Added Member To Class: ClassName=MCU Member=Component C18 0.1uF/10V
+Added Member To Class: ClassName=MCU Member=Component C19 0.1uF/10V
+Added Member To Class: ClassName=MCU Member=Component C20 0.1uF/10V
+Added Member To Class: ClassName=MCU Member=Component C21 0.1uF/10V
+Added Member To Class: ClassName=MCU Member=Component C22 0.1uF/10V
+Added Member To Class: ClassName=MCU Member=Component C23 0.1uF/10V
+Added Member To Class: ClassName=MCU Member=Component C24 0.1uF/10V
+Added Member To Class: ClassName=MCU Member=Component C25 0.1uF/10V
+Added Member To Class: ClassName=IO Member=Component C26 0.1uF/10V
+Added Member To Class: ClassName=IO Member=Component C27 0.1uF/10V
+Added Member To Class: ClassName=IO Member=Component C28 0.1uF/10V
+Added Member To Class: ClassName=POWER Member=Component J1 Header 2x1
+Added Member To Class: ClassName=MCU Member=Component J2 DIP_SW_3
+Added Member To Class: ClassName=MCU Member=Component J3 Header 8x2_Z
+Added Member To Class: ClassName=MCU Member=Component J4 Header 4x1
+Added Member To Class: ClassName=IO Member=Component J5 HEADER
+Added Member To Class: ClassName=POWER Member=Component R1 10k
+Added Member To Class: ClassName=MCU Member=Component R2 10k
+Added Member To Class: ClassName=MCU Member=Component R3 10k
+Added Member To Class: ClassName=MCU Member=Component R4 10k
+Added Member To Class: ClassName=MCU Member=Component R5 10k
+Added Member To Class: ClassName=MCU Member=Component R6 10k
+Added Member To Class: ClassName=MCU Member=Component R7 10k
+Added Member To Class: ClassName=MCU Member=Component R8 DNP/0R
+Added Member To Class: ClassName=MCU Member=Component R9 22R
+Added Member To Class: ClassName=MCU Member=Component R10 22R
+Added Member To Class: ClassName=MCU Member=Component R11 22R
+Added Member To Class: ClassName=MCU Member=Component R12 22R
+Added Member To Class: ClassName=MCU Member=Component R13 22R
+Added Member To Class: ClassName=MCU Member=Component R14 22R
+Added Member To Class: ClassName=MCU Member=Component R15 22R
+Added Member To Class: ClassName=MCU Member=Component R16 1k
+Added Member To Class: ClassName=MCU Member=Component R17 DNP/0R
+Added Member To Class: ClassName=MCU Member=Component R18 10k
+Added Member To Class: ClassName=MCU Member=Component R19 22R
+Added Member To Class: ClassName=MCU Member=Component R20 22R
+Added Member To Class: ClassName=MCU Member=Component R21 1k
+Added Member To Class: ClassName=IO Member=Component R22 22R
+Added Member To Class: ClassName=IO Member=Component R23 22R
+Added Member To Class: ClassName=IO Member=Component R24 22R
+Added Member To Class: ClassName=IO Member=Component R25 22R
+Added Member To Class: ClassName=IO Member=Component R26 22R
+Added Member To Class: ClassName=IO Member=Component R27 22R
+Added Member To Class: ClassName=IO Member=Component R28 10k
+Added Member To Class: ClassName=IO Member=Component R29 10k
+Added Member To Class: ClassName=IO Member=Component R30 10k
+Added Member To Class: ClassName=IO Member=Component R31 10k
+Added Member To Class: ClassName=MCU Member=Component SW1 PushB
+Added Member To Class: ClassName=POWER Member=Component U1 TLV75512PDBVR
+Added Member To Class: ClassName=MCU Member=Component U2 CYUSB3065-BZXC
+Added Member To Class: ClassName=MCU Member=Component U3 SN74LVC2G17DBVR
+Add Class Member: Failed to add class member : Component U4 S25FS128SAGMFI100
+Add Class Member: Failed to add class member : Component U5 MX25L25645GMI-08G
+Added Member To Class: ClassName=POWER Member=Component VR1 LM1117MP-3.3/NOPB
+Add Class Member: Failed to add class member : Component Y1 ECS-2520MVLC-192-BN-TR
+Add Class Member: Failed to add class member : Component Y2 ECS-327ATQMV-AS-TR
+Added Rule: Name=Schematic Supply Nets
+Added Rule: Name=Schematic Supply Nets_1
+Added Class: Name=DIFF90

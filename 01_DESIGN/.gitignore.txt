@@ -1,0 +1,19 @@
+# --- Altium Designer ---
+# Bỏ qua các thư mục lưu bản sao lịch sử (Rất nặng)
+History/
+Project\ Logs*/
+
+# Bỏ qua các file tạm và file khóa
+*.Annotation
+*.Lock
+*.PcbDoc.htm
+*.SchDoc.htm
+
+# Bỏ qua các file kết quả mô phỏng và báo cáo
+*.OutJob
+*.CSV
+*.Txt
+Generated\ Files/
+
+# Bỏ qua các file sao lưu tự động
+*.Bak*
